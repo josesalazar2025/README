@@ -1,7 +1,7 @@
 <h1 align="center">José Salazar</h1>
 
 <p align="center">
-  <b>AI Solutions Specialist · Veterinarian · Founder</b><br/>
+  <b>Full Stack Developer · AI Solutions & Automation Architect</b><br/>
   <sub>Building LLM systems that have to be right, not just sound right.</sub>
 </p>
 
@@ -15,18 +15,11 @@
 
 ## About
 
-I spent more than a decade in veterinary medicine before I wrote production code. I was head of anesthesia and an internist in referral hospitals, co-founded and ran a 24h teaching clinic, taught anatomy at university, and wrote the surgery and anesthesia SOPs for a hospital's ISO certification. The first version of those SOPs was rejected for being too heavy. The second one, designed with the people who had to use it, got adopted. That lesson stuck with me: a system only works if it fits how people actually work.
+Full stack developer and AI solutions architect. I design and build web apps, AI systems and automations end to end, from FastAPI and React to RAG, agentic workflows and **evaluation pipelines** that check whether outputs actually hold up. Before tech, I spent a decade as a veterinarian and founded **EquipaMed**, a diagnostic equipment distributor, so I start from the business problem.
 
-I then founded **EquipaMed**, a company that distributes diagnostic equipment to veterinary clinics in Ecuador and trains vets to get real value out of it. Running it taught me to understand the client's problem before proposing anything.
-
-Today I bring that to AI. I build LLM systems end to end, including RAG pipelines, agentic workflows and, above all, **evaluation pipelines** that check whether an output holds up against ground truth. In healthcare, "sounds plausible" isn't good enough.
-
-- **Joining SITA in January 2027** as an AI Solutions Specialist
-- **1st place, CIFO La Violeta Hackathon 2026**, as team lead on PolySignal
+- **1st place, CIFO La Violeta Hackathon 2026** (team lead, PolySignal)
 - **AWS Certified AI Practitioner**
-- Currently studying Andrew Ng's ML Specialization and Chip Huyen's *AI Engineering* to strengthen my classical ML and evals foundations
-
-Barcelona
+- Based in Barcelona
 
 <br/>
 
