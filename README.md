@@ -74,7 +74,17 @@ Full stack developer and AI solutions architect. I design and build web apps, AI
   </tr>
   <tr><td colspan="2"><br/></td></tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
+      <b>Nexo Austral CRM</b><br/>
+      <sub>Client project · Full stack · In development</sub><br/><br/>
+      A custom CRM for a Barcelona wine distributor's field sales team. It covers visit tracking with voice notes and geolocated check-in, orders with digital delivery signatures, Verifactu-ready invoicing and coverage maps across Barcelona's 73 barrios. AI features include voice-to-structured visits, pre-visit briefings and a weekly lead-capture agent, and every AI-drafted message requires human approval.<br/><br/>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
+      <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white" />
+      <img src="https://img.shields.io/badge/Claude-D97706?style=flat&logo=anthropic&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
       <b>VIO Mapper</b><br/>
       <sub>Technical case study</sub><br/><br/>
       A matching algorithm that maps national vehicle-register records to TecDoc kTypes, built for a technical assessment and published with its approach documented.<br/><br/>
@@ -106,6 +116,8 @@ Full stack developer and AI solutions architect. I design and build web apps, AI
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="React" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="Node.js" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="PostgreSQL" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="40" alt="SQLite" />
   <img width="12" />
